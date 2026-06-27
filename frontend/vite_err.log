@@ -1,0 +1,37 @@
+﻿
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m550[22m[2m[0m ms[22m
+
+  [32m鉃?[39m  [1mLocal[22m:   [36mhttp://localhost:[1m3000[22m/[39m
+[2m  [32m鉃?[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+node.exe : [2m20:39:48[22m [31m[1m[vite][22m[39m [31mInternal server error: Attribute name cannot contain U+0022
+ ("), U+0027 ('), and U+003C (<).[39m
+所在位置 行:1 字符: 1
++ & "D:\node/node.exe" "D:\node/node_modules/npm/bin/npx-cli.js" vite
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([2m20:39:48[2...+003C (<).[39m:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Plugin: [35mvite:vue[39m
+  File: [36mE:/PawMatch/frontend/src/views/Foster.vue[39m:81:42
+[33m  79 |                  <el-form-item label="浠锋牸">{{ selectedService?.pricePerDay }}鍏?澶?/el-form-item>
+  80 |                  <el-form-item label="瀹犵墿鍚嶇О"><el-input v-model="bookForm.petName" placeholder="浣犵殑瀹犵墿鍙粈涔?/></e
+l-form-item>
+  81 |                  <el-form-item label="瀹犵墿绫诲瀷">
+     |                                            ^
+  82 |                    <el-select v-model="bookForm.petType" style="width:100%">
+  83 |                      <el-option label="鐙? value="鐙? /><el-option label="鐚? value="鐚? /><el-option label="鍏朵粬" va
+lue="鍏朵粬" />[39m
+      at createCompilerError (E:\PawMatch\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1378:17)
+      at Object.emitError [as onerr] (E:\PawMatch\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:30
+14:5)
+      at Tokenizer.stateInAttrName (E:\PawMatch\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:868:
+16)
+      at Tokenizer.parse (E:\PawMatch\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:1117:16)
+      at Object.baseParse (E:\PawMatch\frontend\node_modules\@vue\compiler-core\dist\compiler-core.cjs.js:3053:13)
+      at Object.parse (E:\PawMatch\frontend\node_modules\@vue\compiler-dom\dist\compiler-dom.cjs.js:910:23)
+      at Object.parse$1 [as parse] (E:\PawMatch\frontend\node_modules\@vue\compiler-sfc\dist\compiler-sfc.cjs.js:1824:2
+4)
+      at createDescriptor (file:///E:/PawMatch/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:71:43)
+      at transformMain (file:///E:/PawMatch/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:2421:34)
+      at TransformPluginContext.transform (file:///E:/PawMatch/frontend/node_modules/@vitejs/plugin-vue/dist/index.mjs:
+3053:16)
